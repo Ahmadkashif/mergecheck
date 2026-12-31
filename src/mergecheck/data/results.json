@@ -1,0 +1,132 @@
+{
+ "repeats": 100,
+ "cases": 18,
+ "summary": {
+  "50 mergecheck precision": {
+   "miss": 0.071,
+   "inside": 0.929,
+   "width": 0.314,
+   "no answer": 0.0,
+   "worst inside": 0.84
+  },
+  "50 mergecheck recall": {
+   "miss": 0.158,
+   "inside": 0.928,
+   "width": 0.549,
+   "no answer": 0.0,
+   "worst inside": 0.74
+  },
+  "50 random precision": {
+   "miss": 0.258,
+   "inside": 0.971,
+   "width": 0.653,
+   "no answer": 16.7,
+   "worst inside": 0.925
+  },
+  "50 random recall": {
+   "miss": 0.309,
+   "inside": 0.972,
+   "width": 0.709,
+   "no answer": 22.8,
+   "worst inside": 0.909
+  },
+  "50 half and half precision": {
+   "miss": 0.072,
+   "inside": 0.957,
+   "width": 0.335,
+   "no answer": 0.0,
+   "worst inside": 0.91
+  },
+  "50 half and half recall": {
+   "miss": 0.235,
+   "inside": 0.652,
+   "width": 0.495,
+   "no answer": 0.0,
+   "worst inside": 0.34
+  },
+  "100 mergecheck precision": {
+   "miss": 0.049,
+   "inside": 0.958,
+   "width": 0.241,
+   "no answer": 0.0,
+   "worst inside": 0.93
+  },
+  "100 mergecheck recall": {
+   "miss": 0.11,
+   "inside": 0.954,
+   "width": 0.467,
+   "no answer": 0.0,
+   "worst inside": 0.88
+  },
+  "100 random precision": {
+   "miss": 0.205,
+   "inside": 0.966,
+   "width": 0.572,
+   "no answer": 6.8,
+   "worst inside": 0.926
+  },
+  "100 random recall": {
+   "miss": 0.242,
+   "inside": 0.966,
+   "width": 0.636,
+   "no answer": 8.6,
+   "worst inside": 0.907
+  },
+  "100 half and half precision": {
+   "miss": 0.05,
+   "inside": 0.953,
+   "width": 0.246,
+   "no answer": 0.0,
+   "worst inside": 0.92
+  },
+  "100 half and half recall": {
+   "miss": 0.157,
+   "inside": 0.796,
+   "width": 0.515,
+   "no answer": 0.0,
+   "worst inside": 0.59
+  },
+  "200 mergecheck precision": {
+   "miss": 0.037,
+   "inside": 0.949,
+   "width": 0.179,
+   "no answer": 0.0,
+   "worst inside": 0.9
+  },
+  "200 mergecheck recall": {
+   "miss": 0.078,
+   "inside": 0.96,
+   "width": 0.376,
+   "no answer": 0.0,
+   "worst inside": 0.89
+  },
+  "200 random precision": {
+   "miss": 0.14,
+   "inside": 0.962,
+   "width": 0.486,
+   "no answer": 1.9,
+   "worst inside": 0.91
+  },
+  "200 random recall": {
+   "miss": 0.164,
+   "inside": 0.968,
+   "width": 0.547,
+   "no answer": 1.1,
+   "worst inside": 0.93
+  },
+  "200 half and half precision": {
+   "miss": 0.036,
+   "inside": 0.959,
+   "width": 0.178,
+   "no answer": 0.0,
+   "worst inside": 0.93
+  },
+  "200 half and half recall": {
+   "miss": 0.106,
+   "inside": 0.885,
+   "width": 0.449,
+   "no answer": 0.0,
+   "worst inside": 0.8
+  }
+ }
+}
