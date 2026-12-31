@@ -1,0 +1,2545 @@
+{
+ "repeats": 100,
+ "summary": {
+  "50 mergecheck precision": {
+   "miss": 0.071,
+   "inside": 0.929,
+   "width": 0.314,
+   "no answer": 0.0,
+   "worst inside": 0.84
+  },
+  "50 mergecheck recall": {
+   "miss": 0.158,
+   "inside": 0.928,
+   "width": 0.549,
+   "no answer": 0.0,
+   "worst inside": 0.74
+  },
+  "50 random precision": {
+   "miss": 0.258,
+   "inside": 0.971,
+   "width": 0.653,
+   "no answer": 16.7,
+   "worst inside": 0.925
+  },
+  "50 random recall": {
+   "miss": 0.309,
+   "inside": 0.972,
+   "width": 0.709,
+   "no answer": 22.8,
+   "worst inside": 0.909
+  },
+  "50 half and half precision": {
+   "miss": 0.072,
+   "inside": 0.957,
+   "width": 0.335,
+   "no answer": 0.0,
+   "worst inside": 0.91
+  },
+  "50 half and half recall": {
+   "miss": 0.235,
+   "inside": 0.652,
+   "width": 0.495,
+   "no answer": 0.0,
+   "worst inside": 0.34
+  },
+  "100 mergecheck precision": {
+   "miss": 0.049,
+   "inside": 0.958,
+   "width": 0.241,
+   "no answer": 0.0,
+   "worst inside": 0.93
+  },
+  "100 mergecheck recall": {
+   "miss": 0.11,
+   "inside": 0.954,
+   "width": 0.467,
+   "no answer": 0.0,
+   "worst inside": 0.88
+  },
+  "100 random precision": {
+   "miss": 0.205,
+   "inside": 0.966,
+   "width": 0.572,
+   "no answer": 6.8,
+   "worst inside": 0.926
+  },
+  "100 random recall": {
+   "miss": 0.242,
+   "inside": 0.966,
+   "width": 0.636,
+   "no answer": 8.6,
+   "worst inside": 0.907
+  },
+  "100 half and half precision": {
+   "miss": 0.05,
+   "inside": 0.953,
+   "width": 0.246,
+   "no answer": 0.0,
+   "worst inside": 0.92
+  },
+  "100 half and half recall": {
+   "miss": 0.157,
+   "inside": 0.796,
+   "width": 0.515,
+   "no answer": 0.0,
+   "worst inside": 0.59
+  },
+  "200 mergecheck precision": {
+   "miss": 0.037,
+   "inside": 0.949,
+   "width": 0.179,
+   "no answer": 0.0,
+   "worst inside": 0.9
+  },
+  "200 mergecheck recall": {
+   "miss": 0.078,
+   "inside": 0.96,
+   "width": 0.376,
+   "no answer": 0.0,
+   "worst inside": 0.89
+  },
+  "200 random precision": {
+   "miss": 0.14,
+   "inside": 0.962,
+   "width": 0.486,
+   "no answer": 1.9,
+   "worst inside": 0.91
+  },
+  "200 random recall": {
+   "miss": 0.164,
+   "inside": 0.968,
+   "width": 0.547,
+   "no answer": 1.1,
+   "worst inside": 0.93
+  },
+  "200 half and half precision": {
+   "miss": 0.036,
+   "inside": 0.959,
+   "width": 0.178,
+   "no answer": 0.0,
+   "worst inside": 0.93
+  },
+  "200 half and half recall": {
+   "miss": 0.106,
+   "inside": 0.885,
+   "width": 0.449,
+   "no answer": 0.0,
+   "worst inside": 0.8
+  }
+ },
+ "cases": [
+  {
+   "case": "Dn2 words best",
+   "pairs": 13540,
+   "true": 1005,
+   "merged": 1458,
+   "precision": 0.337,
+   "recall": 0.489,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0805,
+     "inside": 0.92,
+     "width": 0.343
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1591,
+     "inside": 0.92,
+     "width": 0.526
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1668,
+     "inside": 0.93,
+     "width": 0.595
+    },
+    "recall": {
+     "none": 2,
+     "miss": 0.2245,
+     "inside": 0.98,
+     "width": 0.669
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0745,
+     "inside": 0.98,
+     "width": 0.344
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2269,
+     "inside": 0.73,
+     "width": 0.548
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0521,
+     "inside": 0.98,
+     "width": 0.27
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1174,
+     "inside": 0.94,
+     "width": 0.435
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1154,
+     "inside": 0.95,
+     "width": 0.481
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1562,
+     "inside": 0.97,
+     "width": 0.571
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0543,
+     "inside": 0.92,
+     "width": 0.25
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1507,
+     "inside": 0.81,
+     "width": 0.541
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0429,
+     "inside": 0.94,
+     "width": 0.199
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0764,
+     "inside": 0.95,
+     "width": 0.353
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0747,
+     "inside": 0.97,
+     "width": 0.372
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1148,
+     "inside": 0.94,
+     "width": 0.452
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.037,
+     "inside": 0.95,
+     "width": 0.181
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0933,
+     "inside": 0.9,
+     "width": 0.433
+    }
+   }
+  },
+  {
+   "case": "Dn2 words strict",
+   "pairs": 13540,
+   "true": 1005,
+   "merged": 729,
+   "precision": 0.433,
+   "recall": 0.314,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0848,
+     "inside": 0.9,
+     "width": 0.346
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1499,
+     "inside": 0.93,
+     "width": 0.517
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 5,
+     "miss": 0.3129,
+     "inside": 0.989,
+     "width": 0.697
+    },
+    "recall": {
+     "none": 3,
+     "miss": 0.2259,
+     "inside": 0.969,
+     "width": 0.666
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0644,
+     "inside": 0.99,
+     "width": 0.357
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1687,
+     "inside": 0.84,
+     "width": 0.634
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0595,
+     "inside": 0.95,
+     "width": 0.265
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0895,
+     "inside": 0.94,
+     "width": 0.389
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1949,
+     "inside": 0.98,
+     "width": 0.593
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1545,
+     "inside": 0.98,
+     "width": 0.534
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0445,
+     "inside": 0.98,
+     "width": 0.263
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.119,
+     "inside": 0.84,
+     "width": 0.48
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0407,
+     "inside": 0.92,
+     "width": 0.19
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.063,
+     "inside": 0.95,
+     "width": 0.291
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1358,
+     "inside": 0.95,
+     "width": 0.506
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0955,
+     "inside": 0.94,
+     "width": 0.418
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0356,
+     "inside": 0.97,
+     "width": 0.19
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0823,
+     "inside": 0.86,
+     "width": 0.347
+    }
+   }
+  },
+  {
+   "case": "Dn2 words loose",
+   "pairs": 13540,
+   "true": 1005,
+   "merged": 2928,
+   "precision": 0.232,
+   "recall": 0.676,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0667,
+     "inside": 0.95,
+     "width": 0.301
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1448,
+     "inside": 0.85,
+     "width": 0.45
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1036,
+     "inside": 0.94,
+     "width": 0.448
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2333,
+     "inside": 0.96,
+     "width": 0.642
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0686,
+     "inside": 0.96,
+     "width": 0.31
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1753,
+     "inside": 0.74,
+     "width": 0.521
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0495,
+     "inside": 0.97,
+     "width": 0.244
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1103,
+     "inside": 0.91,
+     "width": 0.403
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0791,
+     "inside": 0.94,
+     "width": 0.332
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1533,
+     "inside": 0.95,
+     "width": 0.533
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0473,
+     "inside": 0.94,
+     "width": 0.227
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1615,
+     "inside": 0.72,
+     "width": 0.456
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0392,
+     "inside": 0.96,
+     "width": 0.183
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0945,
+     "inside": 0.92,
+     "width": 0.337
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0435,
+     "inside": 0.97,
+     "width": 0.243
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.097,
+     "inside": 1.0,
+     "width": 0.421
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.035,
+     "inside": 0.96,
+     "width": 0.162
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1354,
+     "inside": 0.8,
+     "width": 0.431
+    }
+   }
+  },
+  {
+   "case": "Dn2 rare words best",
+   "pairs": 13540,
+   "true": 1005,
+   "merged": 1696,
+   "precision": 0.365,
+   "recall": 0.616,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0802,
+     "inside": 0.91,
+     "width": 0.34
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1059,
+     "inside": 0.96,
+     "width": 0.505
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1381,
+     "inside": 0.99,
+     "width": 0.587
+    },
+    "recall": {
+     "none": 2,
+     "miss": 0.222,
+     "inside": 0.949,
+     "width": 0.667
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0735,
+     "inside": 0.97,
+     "width": 0.348
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1503,
+     "inside": 0.85,
+     "width": 0.533
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0546,
+     "inside": 0.97,
+     "width": 0.271
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0806,
+     "inside": 0.97,
+     "width": 0.423
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1154,
+     "inside": 0.96,
+     "width": 0.453
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1405,
+     "inside": 0.97,
+     "width": 0.54
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0523,
+     "inside": 0.96,
+     "width": 0.256
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.114,
+     "inside": 0.89,
+     "width": 0.448
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0412,
+     "inside": 0.96,
+     "width": 0.205
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0552,
+     "inside": 1.0,
+     "width": 0.332
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0794,
+     "inside": 0.96,
+     "width": 0.352
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0936,
+     "inside": 0.96,
+     "width": 0.438
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.037,
+     "inside": 0.97,
+     "width": 0.184
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0811,
+     "inside": 0.94,
+     "width": 0.349
+    }
+   }
+  },
+  {
+   "case": "Dn2 rare words strict",
+   "pairs": 13540,
+   "true": 1005,
+   "merged": 848,
+   "precision": 0.46,
+   "recall": 0.388,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.083,
+     "inside": 0.89,
+     "width": 0.349
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1089,
+     "inside": 1.0,
+     "width": 0.508
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 6,
+     "miss": 0.2801,
+     "inside": 0.989,
+     "width": 0.677
+    },
+    "recall": {
+     "none": 1,
+     "miss": 0.2707,
+     "inside": 0.97,
+     "width": 0.657
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0784,
+     "inside": 0.96,
+     "width": 0.357
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1311,
+     "inside": 0.86,
+     "width": 0.551
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.056,
+     "inside": 0.98,
+     "width": 0.261
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0681,
+     "inside": 1.0,
+     "width": 0.373
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1497,
+     "inside": 0.98,
+     "width": 0.594
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1429,
+     "inside": 0.97,
+     "width": 0.563
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0546,
+     "inside": 0.94,
+     "width": 0.264
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0851,
+     "inside": 0.87,
+     "width": 0.406
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0422,
+     "inside": 0.94,
+     "width": 0.198
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0479,
+     "inside": 0.98,
+     "width": 0.282
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1152,
+     "inside": 0.94,
+     "width": 0.475
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1081,
+     "inside": 0.97,
+     "width": 0.433
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0336,
+     "inside": 0.96,
+     "width": 0.191
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0623,
+     "inside": 0.9,
+     "width": 0.29
+    }
+   }
+  },
+  {
+   "case": "Dn2 rare words loose",
+   "pairs": 13540,
+   "true": 1005,
+   "merged": 3392,
+   "precision": 0.25,
+   "recall": 0.843,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0716,
+     "inside": 0.84,
+     "width": 0.278
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0989,
+     "inside": 0.98,
+     "width": 0.388
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0933,
+     "inside": 0.94,
+     "width": 0.43
+    },
+    "recall": {
+     "none": 1,
+     "miss": 0.1934,
+     "inside": 0.909,
+     "width": 0.604
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0718,
+     "inside": 0.94,
+     "width": 0.317
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1237,
+     "inside": 0.62,
+     "width": 0.323
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0505,
+     "inside": 0.94,
+     "width": 0.233
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0746,
+     "inside": 0.98,
+     "width": 0.356
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.076,
+     "inside": 0.95,
+     "width": 0.312
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.117,
+     "inside": 0.97,
+     "width": 0.471
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0454,
+     "inside": 0.94,
+     "width": 0.233
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0796,
+     "inside": 0.89,
+     "width": 0.332
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0385,
+     "inside": 0.96,
+     "width": 0.178
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0527,
+     "inside": 0.97,
+     "width": 0.293
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0484,
+     "inside": 0.94,
+     "width": 0.233
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0724,
+     "inside": 0.98,
+     "width": 0.36
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0353,
+     "inside": 0.96,
+     "width": 0.167
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0609,
+     "inside": 0.86,
+     "width": 0.26
+    }
+   }
+  },
+  {
+   "case": "Dn2 letters best",
+   "pairs": 13540,
+   "true": 1005,
+   "merged": 1664,
+   "precision": 0.309,
+   "recall": 0.512,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0788,
+     "inside": 0.93,
+     "width": 0.32
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1986,
+     "inside": 0.9,
+     "width": 0.533
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1606,
+     "inside": 0.99,
+     "width": 0.557
+    },
+    "recall": {
+     "none": 3,
+     "miss": 0.2236,
+     "inside": 0.979,
+     "width": 0.67
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0699,
+     "inside": 0.92,
+     "width": 0.33
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2219,
+     "inside": 0.76,
+     "width": 0.578
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0441,
+     "inside": 0.98,
+     "width": 0.254
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1548,
+     "inside": 0.88,
+     "width": 0.451
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1028,
+     "inside": 0.97,
+     "width": 0.452
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1699,
+     "inside": 0.92,
+     "width": 0.56
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0514,
+     "inside": 0.92,
+     "width": 0.245
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1336,
+     "inside": 0.92,
+     "width": 0.609
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0409,
+     "inside": 0.96,
+     "width": 0.19
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0926,
+     "inside": 0.9,
+     "width": 0.365
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0651,
+     "inside": 0.96,
+     "width": 0.341
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1042,
+     "inside": 0.95,
+     "width": 0.442
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0334,
+     "inside": 0.98,
+     "width": 0.177
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1047,
+     "inside": 0.93,
+     "width": 0.461
+    }
+   }
+  },
+  {
+   "case": "Dn2 letters strict",
+   "pairs": 13540,
+   "true": 1005,
+   "merged": 832,
+   "precision": 0.388,
+   "recall": 0.321,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0762,
+     "inside": 0.91,
+     "width": 0.335
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1549,
+     "inside": 0.91,
+     "width": 0.526
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 4,
+     "miss": 0.2656,
+     "inside": 0.99,
+     "width": 0.684
+    },
+    "recall": {
+     "none": 4,
+     "miss": 0.2561,
+     "inside": 0.927,
+     "width": 0.658
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0685,
+     "inside": 0.99,
+     "width": 0.351
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1881,
+     "inside": 0.81,
+     "width": 0.665
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0527,
+     "inside": 0.97,
+     "width": 0.256
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1118,
+     "inside": 0.93,
+     "width": 0.414
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 1,
+     "miss": 0.1563,
+     "inside": 0.97,
+     "width": 0.586
+    },
+    "recall": {
+     "none": 1,
+     "miss": 0.1416,
+     "inside": 0.99,
+     "width": 0.536
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0521,
+     "inside": 0.95,
+     "width": 0.258
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1199,
+     "inside": 0.87,
+     "width": 0.612
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0398,
+     "inside": 0.95,
+     "width": 0.182
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0757,
+     "inside": 0.89,
+     "width": 0.304
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1119,
+     "inside": 0.91,
+     "width": 0.468
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0902,
+     "inside": 0.97,
+     "width": 0.422
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0385,
+     "inside": 0.97,
+     "width": 0.187
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0686,
+     "inside": 0.94,
+     "width": 0.38
+    }
+   }
+  },
+  {
+   "case": "Dn2 letters loose",
+   "pairs": 13540,
+   "true": 1005,
+   "merged": 3328,
+   "precision": 0.196,
+   "recall": 0.65,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0551,
+     "inside": 0.97,
+     "width": 0.284
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1817,
+     "inside": 0.74,
+     "width": 0.412
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0956,
+     "inside": 0.95,
+     "width": 0.399
+    },
+    "recall": {
+     "none": 2,
+     "miss": 0.2745,
+     "inside": 0.939,
+     "width": 0.661
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0532,
+     "inside": 0.96,
+     "width": 0.292
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2241,
+     "inside": 0.62,
+     "width": 0.488
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0437,
+     "inside": 0.93,
+     "width": 0.226
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1228,
+     "inside": 0.88,
+     "width": 0.391
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0728,
+     "inside": 0.94,
+     "width": 0.296
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1667,
+     "inside": 0.94,
+     "width": 0.552
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0409,
+     "inside": 0.96,
+     "width": 0.215
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1552,
+     "inside": 0.8,
+     "width": 0.503
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0276,
+     "inside": 0.96,
+     "width": 0.163
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0884,
+     "inside": 0.91,
+     "width": 0.334
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0462,
+     "inside": 0.96,
+     "width": 0.214
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1099,
+     "inside": 0.93,
+     "width": 0.43
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0287,
+     "inside": 0.97,
+     "width": 0.154
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1119,
+     "inside": 0.91,
+     "width": 0.463
+    }
+   }
+  },
+  {
+   "case": "Dn7 words best",
+   "pairs": 43418,
+   "true": 763,
+   "merged": 1106,
+   "precision": 0.29,
+   "recall": 0.421,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0731,
+     "inside": 0.95,
+     "width": 0.31
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2098,
+     "inside": 0.9,
+     "width": 0.667
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 20,
+     "miss": 0.3423,
+     "inside": 0.95,
+     "width": 0.76
+    },
+    "recall": {
+     "none": 45,
+     "miss": 0.3867,
+     "inside": 0.982,
+     "width": 0.762
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0732,
+     "inside": 0.96,
+     "width": 0.332
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.3705,
+     "inside": 0.49,
+     "width": 0.444
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0507,
+     "inside": 0.95,
+     "width": 0.238
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1308,
+     "inside": 0.98,
+     "width": 0.571
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 6,
+     "miss": 0.2734,
+     "inside": 0.926,
+     "width": 0.688
+    },
+    "recall": {
+     "none": 18,
+     "miss": 0.4047,
+     "inside": 0.976,
+     "width": 0.726
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0568,
+     "inside": 0.96,
+     "width": 0.24
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2371,
+     "inside": 0.76,
+     "width": 0.616
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0403,
+     "inside": 0.93,
+     "width": 0.182
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1045,
+     "inside": 1.0,
+     "width": 0.474
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 1,
+     "miss": 0.1577,
+     "inside": 0.96,
+     "width": 0.601
+    },
+    "recall": {
+     "none": 4,
+     "miss": 0.2002,
+     "inside": 0.969,
+     "width": 0.679
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0351,
+     "inside": 0.96,
+     "width": 0.175
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1284,
+     "inside": 0.95,
+     "width": 0.669
+    }
+   }
+  },
+  {
+   "case": "Dn7 words strict",
+   "pairs": 43418,
+   "true": 763,
+   "merged": 566,
+   "precision": 0.378,
+   "recall": 0.28,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0692,
+     "inside": 0.96,
+     "width": 0.313
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2464,
+     "inside": 0.92,
+     "width": 0.664
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 49,
+     "miss": 0.3732,
+     "inside": 1.0,
+     "width": 0.784
+    },
+    "recall": {
+     "none": 39,
+     "miss": 0.3341,
+     "inside": 0.984,
+     "width": 0.76
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0785,
+     "inside": 0.96,
+     "width": 0.346
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.3157,
+     "inside": 0.65,
+     "width": 0.598
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0433,
+     "inside": 0.96,
+     "width": 0.232
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1333,
+     "inside": 0.96,
+     "width": 0.526
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 29,
+     "miss": 0.4101,
+     "inside": 0.986,
+     "width": 0.749
+    },
+    "recall": {
+     "none": 12,
+     "miss": 0.327,
+     "inside": 0.943,
+     "width": 0.731
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0548,
+     "inside": 0.96,
+     "width": 0.257
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.19,
+     "inside": 0.85,
+     "width": 0.707
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0342,
+     "inside": 0.93,
+     "width": 0.167
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0895,
+     "inside": 0.95,
+     "width": 0.39
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 7,
+     "miss": 0.2585,
+     "inside": 0.978,
+     "width": 0.698
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2338,
+     "inside": 0.95,
+     "width": 0.65
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0371,
+     "inside": 0.95,
+     "width": 0.185
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1244,
+     "inside": 0.82,
+     "width": 0.571
+    }
+   }
+  },
+  {
+   "case": "Dn7 words loose",
+   "pairs": 43418,
+   "true": 763,
+   "merged": 2252,
+   "precision": 0.197,
+   "recall": 0.581,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0532,
+     "inside": 0.97,
+     "width": 0.282
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1874,
+     "inside": 0.9,
+     "width": 0.613
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 7,
+     "miss": 0.2147,
+     "inside": 0.925,
+     "width": 0.668
+    },
+    "recall": {
+     "none": 43,
+     "miss": 0.4345,
+     "inside": 1.0,
+     "width": 0.775
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0685,
+     "inside": 0.91,
+     "width": 0.297
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.356,
+     "inside": 0.34,
+     "width": 0.305
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0391,
+     "inside": 0.98,
+     "width": 0.224
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1469,
+     "inside": 0.95,
+     "width": 0.576
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1351,
+     "inside": 0.97,
+     "width": 0.578
+    },
+    "recall": {
+     "none": 19,
+     "miss": 0.2913,
+     "inside": 0.988,
+     "width": 0.741
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0476,
+     "inside": 0.96,
+     "width": 0.214
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.244,
+     "inside": 0.61,
+     "width": 0.478
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0291,
+     "inside": 0.98,
+     "width": 0.174
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1093,
+     "inside": 0.98,
+     "width": 0.504
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1066,
+     "inside": 0.96,
+     "width": 0.448
+    },
+    "recall": {
+     "none": 2,
+     "miss": 0.2594,
+     "inside": 0.949,
+     "width": 0.673
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0335,
+     "inside": 0.96,
+     "width": 0.154
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1618,
+     "inside": 0.85,
+     "width": 0.544
+    }
+   }
+  },
+  {
+   "case": "Dn7 rare words best",
+   "pairs": 43418,
+   "true": 763,
+   "merged": 858,
+   "precision": 0.538,
+   "recall": 0.606,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0726,
+     "inside": 0.94,
+     "width": 0.331
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1537,
+     "inside": 0.97,
+     "width": 0.619
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 39,
+     "miss": 0.4048,
+     "inside": 0.984,
+     "width": 0.734
+    },
+    "recall": {
+     "none": 43,
+     "miss": 0.4271,
+     "inside": 0.982,
+     "width": 0.754
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0816,
+     "inside": 0.97,
+     "width": 0.358
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2461,
+     "inside": 0.57,
+     "width": 0.418
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0538,
+     "inside": 0.96,
+     "width": 0.245
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1057,
+     "inside": 0.96,
+     "width": 0.537
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 6,
+     "miss": 0.3266,
+     "inside": 0.989,
+     "width": 0.738
+    },
+    "recall": {
+     "none": 12,
+     "miss": 0.3145,
+     "inside": 0.977,
+     "width": 0.733
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0503,
+     "inside": 0.95,
+     "width": 0.264
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1632,
+     "inside": 0.83,
+     "width": 0.493
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0338,
+     "inside": 0.95,
+     "width": 0.179
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0779,
+     "inside": 0.98,
+     "width": 0.436
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 3,
+     "miss": 0.2461,
+     "inside": 1.0,
+     "width": 0.674
+    },
+    "recall": {
+     "none": 5,
+     "miss": 0.2257,
+     "inside": 0.989,
+     "width": 0.694
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0392,
+     "inside": 0.95,
+     "width": 0.191
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1154,
+     "inside": 0.87,
+     "width": 0.473
+    }
+   }
+  },
+  {
+   "case": "Dn7 rare words strict",
+   "pairs": 43418,
+   "true": 763,
+   "merged": 429,
+   "precision": 0.72,
+   "recall": 0.405,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.07,
+     "inside": 0.96,
+     "width": 0.315
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1025,
+     "inside": 0.98,
+     "width": 0.539
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 64,
+     "miss": 0.3664,
+     "inside": 0.972,
+     "width": 0.786
+    },
+    "recall": {
+     "none": 40,
+     "miss": 0.4123,
+     "inside": 1.0,
+     "width": 0.773
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0721,
+     "inside": 0.94,
+     "width": 0.326
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2197,
+     "inside": 0.79,
+     "width": 0.588
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0507,
+     "inside": 0.93,
+     "width": 0.233
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0853,
+     "inside": 0.98,
+     "width": 0.431
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 39,
+     "miss": 0.3635,
+     "inside": 0.967,
+     "width": 0.777
+    },
+    "recall": {
+     "none": 21,
+     "miss": 0.3076,
+     "inside": 1.0,
+     "width": 0.756
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.048,
+     "inside": 0.97,
+     "width": 0.237
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.133,
+     "inside": 0.85,
+     "width": 0.571
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0368,
+     "inside": 0.93,
+     "width": 0.17
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0582,
+     "inside": 0.97,
+     "width": 0.331
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 13,
+     "miss": 0.2745,
+     "inside": 0.931,
+     "width": 0.712
+    },
+    "recall": {
+     "none": 1,
+     "miss": 0.2496,
+     "inside": 0.98,
+     "width": 0.68
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0328,
+     "inside": 0.96,
+     "width": 0.173
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0934,
+     "inside": 0.89,
+     "width": 0.426
+    }
+   }
+  },
+  {
+   "case": "Dn7 rare words loose",
+   "pairs": 43418,
+   "true": 763,
+   "merged": 1716,
+   "precision": 0.344,
+   "recall": 0.775,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.066,
+     "inside": 0.88,
+     "width": 0.295
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1281,
+     "inside": 0.97,
+     "width": 0.538
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 11,
+     "miss": 0.3135,
+     "inside": 0.966,
+     "width": 0.722
+    },
+    "recall": {
+     "none": 42,
+     "miss": 0.3074,
+     "inside": 0.983,
+     "width": 0.747
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0812,
+     "inside": 0.97,
+     "width": 0.343
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.22,
+     "inside": 0.38,
+     "width": 0.278
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0449,
+     "inside": 0.93,
+     "width": 0.216
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.097,
+     "inside": 0.98,
+     "width": 0.502
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 1,
+     "miss": 0.2246,
+     "inside": 0.96,
+     "width": 0.634
+    },
+    "recall": {
+     "none": 17,
+     "miss": 0.2679,
+     "inside": 0.976,
+     "width": 0.708
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0509,
+     "inside": 0.96,
+     "width": 0.253
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1493,
+     "inside": 0.59,
+     "width": 0.333
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0341,
+     "inside": 0.9,
+     "width": 0.164
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0783,
+     "inside": 0.97,
+     "width": 0.439
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1242,
+     "inside": 0.96,
+     "width": 0.549
+    },
+    "recall": {
+     "none": 1,
+     "miss": 0.1893,
+     "inside": 0.99,
+     "width": 0.619
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0372,
+     "inside": 0.95,
+     "width": 0.183
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1196,
+     "inside": 0.82,
+     "width": 0.368
+    }
+   }
+  },
+  {
+   "case": "Dn7 letters best",
+   "pairs": 43418,
+   "true": 763,
+   "merged": 967,
+   "precision": 0.364,
+   "recall": 0.461,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0662,
+     "inside": 0.95,
+     "width": 0.313
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.171,
+     "inside": 0.98,
+     "width": 0.647
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 29,
+     "miss": 0.3579,
+     "inside": 1.0,
+     "width": 0.758
+    },
+    "recall": {
+     "none": 46,
+     "miss": 0.3502,
+     "inside": 1.0,
+     "width": 0.765
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0814,
+     "inside": 0.91,
+     "width": 0.345
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.302,
+     "inside": 0.59,
+     "width": 0.508
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0502,
+     "inside": 0.94,
+     "width": 0.232
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1004,
+     "inside": 0.98,
+     "width": 0.556
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 15,
+     "miss": 0.3266,
+     "inside": 0.976,
+     "width": 0.687
+    },
+    "recall": {
+     "none": 14,
+     "miss": 0.3808,
+     "inside": 0.988,
+     "width": 0.73
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0537,
+     "inside": 0.96,
+     "width": 0.254
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2008,
+     "inside": 0.81,
+     "width": 0.59
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0413,
+     "inside": 0.99,
+     "width": 0.176
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0712,
+     "inside": 1.0,
+     "width": 0.444
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.2026,
+     "inside": 0.98,
+     "width": 0.635
+    },
+    "recall": {
+     "none": 1,
+     "miss": 0.2343,
+     "inside": 0.97,
+     "width": 0.687
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0377,
+     "inside": 0.98,
+     "width": 0.185
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1031,
+     "inside": 0.93,
+     "width": 0.573
+    }
+   }
+  },
+  {
+   "case": "Dn7 letters strict",
+   "pairs": 43418,
+   "true": 763,
+   "merged": 484,
+   "precision": 0.483,
+   "recall": 0.307,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0681,
+     "inside": 0.94,
+     "width": 0.31
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1773,
+     "inside": 0.95,
+     "width": 0.621
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 53,
+     "miss": 0.4181,
+     "inside": 1.0,
+     "width": 0.787
+    },
+    "recall": {
+     "none": 53,
+     "miss": 0.4104,
+     "inside": 0.979,
+     "width": 0.768
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0709,
+     "inside": 0.96,
+     "width": 0.36
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2956,
+     "inside": 0.67,
+     "width": 0.572
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0455,
+     "inside": 0.95,
+     "width": 0.219
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.122,
+     "inside": 0.98,
+     "width": 0.502
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 26,
+     "miss": 0.3671,
+     "inside": 1.0,
+     "width": 0.755
+    },
+    "recall": {
+     "none": 14,
+     "miss": 0.3352,
+     "inside": 0.907,
+     "width": 0.723
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0509,
+     "inside": 0.97,
+     "width": 0.265
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1773,
+     "inside": 0.78,
+     "width": 0.661
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0297,
+     "inside": 0.98,
+     "width": 0.153
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0713,
+     "inside": 0.98,
+     "width": 0.384
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 10,
+     "miss": 0.3122,
+     "inside": 1.0,
+     "width": 0.739
+    },
+    "recall": {
+     "none": 4,
+     "miss": 0.2301,
+     "inside": 0.99,
+     "width": 0.67
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0405,
+     "inside": 0.93,
+     "width": 0.191
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1168,
+     "inside": 0.86,
+     "width": 0.524
+    }
+   }
+  },
+  {
+   "case": "Dn7 letters loose",
+   "pairs": 43418,
+   "true": 763,
+   "merged": 1935,
+   "precision": 0.247,
+   "recall": 0.626,
+   "mergecheck 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0563,
+     "inside": 0.96,
+     "width": 0.292
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1619,
+     "inside": 0.94,
+     "width": 0.612
+    }
+   },
+   "random 50": {
+    "precision": {
+     "none": 14,
+     "miss": 0.2426,
+     "inside": 0.965,
+     "width": 0.679
+    },
+    "recall": {
+     "none": 42,
+     "miss": 0.3794,
+     "inside": 1.0,
+     "width": 0.758
+    }
+   },
+   "half and half 50": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0724,
+     "inside": 0.98,
+     "width": 0.312
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.3018,
+     "inside": 0.42,
+     "width": 0.366
+    }
+   },
+   "mergecheck 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0388,
+     "inside": 0.98,
+     "width": 0.215
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.12,
+     "inside": 0.98,
+     "width": 0.571
+    }
+   },
+   "random 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.2094,
+     "inside": 0.97,
+     "width": 0.592
+    },
+    "recall": {
+     "none": 26,
+     "miss": 0.3798,
+     "inside": 0.973,
+     "width": 0.738
+    }
+   },
+   "half and half 100": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0472,
+     "inside": 0.95,
+     "width": 0.233
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.2149,
+     "inside": 0.64,
+     "width": 0.435
+    }
+   },
+   "mergecheck 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0355,
+     "inside": 0.94,
+     "width": 0.168
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.0932,
+     "inside": 0.98,
+     "width": 0.483
+    }
+   },
+   "random 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.1249,
+     "inside": 0.98,
+     "width": 0.483
+    },
+    "recall": {
+     "none": 1,
+     "miss": 0.2367,
+     "inside": 0.99,
+     "width": 0.67
+    }
+   },
+   "half and half 200": {
+    "precision": {
+     "none": 0,
+     "miss": 0.0332,
+     "inside": 0.93,
+     "width": 0.167
+    },
+    "recall": {
+     "none": 0,
+     "miss": 0.1357,
+     "inside": 0.9,
+     "width": 0.522
+    }
+   }
+  }
+ ]
+}
